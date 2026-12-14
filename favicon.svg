@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="K logo">
+  <defs>
+    <linearGradient id="k-grad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0B1220"/>
+  <g fill="none" stroke="url(#k-grad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 15 V49"/>
+    <path d="M44 16 L27 32 L44 48"/>
+  </g>
+  <circle cx="49" cy="15" r="2.6" fill="#22D3EE"/>
+</svg>
